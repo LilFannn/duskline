@@ -213,7 +213,7 @@ addEventListener("keydown", (e) => {
   if (e.repeat) return;
   if (e.code === "Space" || e.code === "Enter") { e.preventDefault(); press(); }
   else if (e.key >= "1" && e.key <= "3" && st.phase === "idle" && unlocked(+e.key - 1)) { st.water = +e.key - 1; showIdle(); }
-  else if (e.key === "l" || e.key === "L") { if ($("panel").className !== "open") showLog(st.phase === "cover" ? "cover" : "idle"); }
+  else if (e.key === "l" || e.key === "L") { if ($("panel").className !== "open" && (st.phase === "cover" || st.phase === "idle")) showLog(st.phase); }
   else if (e.key === "m" || e.key === "M") { st.muted = !st.muted; setMuted(st.muted); toast(st.muted ? "🔇 muted" : "🔊 sound on"); }
 });
 addEventListener("keyup", (e) => { if (e.code === "Space") release(); });

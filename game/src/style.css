@@ -30,8 +30,8 @@ button:hover{filter:brightness(1.12)}button:active{transform:scale(.97)}
 #panel{position:absolute;inset:0;display:none;align-items:center;justify-content:center;z-index:8;background:rgba(3,10,26,.45)}
 #panel.open{display:flex}
 .card{background:linear-gradient(180deg,rgba(13,38,72,.97),rgba(7,22,48,.97));border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:18px 24px;width:min(880px,92%);max-height:88%;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.6)}
-.card h2{font-size:32px;color:#ffe9c4;margin-bottom:4px}
-.card .sub{opacity:.85;font-weight:600;margin-bottom:16px}
+.card h2{font-size:28px;color:#ffe9c4;margin-bottom:4px}
+.card .sub{opacity:.85;font-weight:600;margin-bottom:10px}
 .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:12px}
 .cell{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:6px 4px;text-align:center}
 .cell .fish{font-size:25px;line-height:1.1}
